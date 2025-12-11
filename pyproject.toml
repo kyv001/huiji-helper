@@ -1,0 +1,12 @@
+[project]
+name = "huiji-helper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiohttp>=3.13.2",
+    "fastapi>=0.124.2",
+    "lxml>=6.0.2",
+    "uvicorn>=0.38.0",
+]
