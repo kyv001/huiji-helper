@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+
+cd /data/Programming/huiji_helper
+uv run main.py > /tmp/huiji-helper.log 2>&1
